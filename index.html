@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chiang Mai Night Bazaar website concept</title>
+<!-- CONCEPT ONLY. Remove this noindex line at launch (see README launch checklist). -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept site for Chiang Mai Night Bazaar, a Northern Thai restaurant at 215 W North Ave in Old Town, Chicago. Built by Jason Kemp as a pitch. Not the restaurant's live site.">
+<meta name="theme-color" content="#12172b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Chonburi&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Quiet concept note. Stays on every page of the concept. Delete at launch. -->
+<aside class="concept-strip" aria-label="About this page">
+  <div class="wrap concept-strip__in">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+    <button type="button" class="concept-strip__btn" id="openConcept" aria-haspopup="dialog">About this concept</button>
+  </div>
+</aside>
+
+<header class="site-header" id="top">
+  <div class="wrap site-header__in">
+    <a class="brand" href="#/" aria-label="Chiang Mai Night Bazaar, home">
+      <svg class="brand__mark" viewBox="0 0 60 130" aria-hidden="true" focusable="false"><use href="#lantern"/></svg>
+      <span class="brand__name">Chiang Mai <span>Night Bazaar</span></span>
+    </a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span class="nav-toggle__label">Pages</span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main">
+      <ul>
+        <li><a href="#/menu" data-nav="menu">Menu</a></li>
+        <li><a href="#/reserve" data-nav="reserve">Reserve</a></li>
+        <li><a href="#/groups" data-nav="groups">Groups and catering</a></li>
+        <li><a href="#/story" data-nav="story">Story</a></li>
+        <li><a href="#/visit" data-nav="visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__cta">
+      <a class="btn btn--ghost btn--sm" data-link="order" href="https://order.toasttab.com/online/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener">Order online</a>
+      <a class="btn btn--gold btn--sm" href="#/reserve">Reserve</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================== HOME ============================== -->
+  <section class="page" data-page="home" aria-labelledby="home-h">
+    <div class="hero band band--night">
+      <svg class="lantern-string" viewBox="0 0 1200 190" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+        <path class="lantern-string__wire" d="M-20 6 Q 300 52 600 30 T 1220 10" fill="none"/>
+        <g class="sway sway--a" style="color:var(--lantern-red)"><use href="#lantern" x="70" y="18" width="52" height="113"/></g>
+        <g class="sway sway--b" style="color:var(--lantern-blue)"><use href="#lantern" x="225" y="33" width="46" height="100"/></g>
+        <g class="sway sway--c" style="color:var(--marigold)"><use href="#lantern" x="380" y="38" width="56" height="121"/></g>
+        <g class="sway sway--a" style="color:var(--lantern-pink)"><use href="#lantern" x="560" y="32" width="48" height="104"/></g>
+        <g class="sway sway--b" style="color:var(--lantern-leaf)"><use href="#lantern" x="735" y="26" width="54" height="117"/></g>
+        <g class="sway sway--c" style="color:var(--lantern-red)"><use href="#lantern" x="905" y="19" width="46" height="100"/></g>
+        <g class="sway sway--a" style="color:var(--lantern-blue)"><use href="#lantern" x="1065" y="12" width="52" height="113"/></g>
+      </svg>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="status" id="openStatus" data-status>Checking posted hours</p>
+          <h1 id="home-h">Northern Thai soul, Chicago spirit.</h1>
+          <p class="hero__lede">Khao soi, house-made sai oua and the chili dips of Chiang Mai's night markets. Lunch and dinner every day at 215 W North Ave in Old Town.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#/reserve">Reserve a table</a>
+            <a class="btn btn--paper" href="#/menu">Read the full menu</a>
+          </div>
+          <p class="hero__sub"><a data-link="order" href="https://order.toasttab.com/online/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener">Order pickup or delivery on Toast</a></p>
+        </div>
+        <figure class="hero__photo arch">
+          <img src="img/dining-room-open-sign.webp" width="1000" height="985" alt="The dining room at Chiang Mai Night Bazaar: wood lattice walls, gold chandeliers, set tables and a lit Open sign" fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+
+    <div class="band band--paper">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Start here</p>
+          <h2>Four dishes the kitchen leads with</h2>
+          <p class="sec-head__note">New to Northern Thai food? These are the plates the restaurant puts first.</p>
+        </div>
+        <div class="leads">
+          <article class="lead lead--big">
+            <img src="img/khao-soi.webp" width="1000" height="667" alt="Khao soi in a brass bowl with crispy noodles on top and small dishes of condiments beside it" loading="lazy">
+            <div class="lead__body">
+              <h3>Khao Soi Gai</h3>
+              <p>Tender chicken simmered in a rich, aromatic coconut curry broth, served with soft wheat noodles and topped with a nest of crispy golden noodles.</p>
+            </div>
+          </article>
+          <article class="lead">
+            <img src="img/lanna-combo.webp" width="900" height="600" alt="Lanna Combo sharing platter with green chili dip, sliced sausage, soft boiled eggs, pork rinds and fresh vegetables" loading="lazy">
+            <div class="lead__body">
+              <h3>Lanna Combo</h3>
+              <p>A sharing platter with green chili dip, sai oua sausage, crispy pork belly, pork rinds, soft boiled eggs and fresh vegetables.</p>
+            </div>
+          </article>
+          <article class="lead">
+            <img src="img/sai-oua.webp" width="900" height="566" alt="Sliced sai oua sausage on a banana leaf with fresh herbs" loading="lazy">
+            <div class="lead__body">
+              <h3>Sai Oua</h3>
+              <p>House-made Northern Thai herb sausage. Grilled pork with lemongrass, kaffir lime leaves and galangal.</p>
+            </div>
+          </article>
+          <article class="lead">
+            <img src="img/goong-tod-kluer.webp" width="900" height="555" alt="Goong tod kluer, fried shrimp with garlic in a white bowl" loading="lazy">
+            <div class="lead__body">
+              <h3>Goong Tod Kluer</h3>
+              <p>Crispy fried shrimp tossed with garlic and sea salt.</p>
+            </div>
+          </article>
+        </div>
+        <p class="more"><a class="btn btn--ink" href="#/menu">See every dish on the menu</a></p>
+      </div>
+    </div>
+
+    <div class="band band--lacquer">
+      <div class="wrap">
+        <div class="sec-head sec-head--on-dark">
+          <p class="eyebrow">Heat and spice</p>
+          <h2>Pick your heat before you order</h2>
+        </div>
+        <ol class="heat" data-heat></ol>
+      </div>
+    </div>
+
+    <div class="band band--night band--lattice">
+      <div class="wrap split">
+        <figure class="split__photo">
+          <img src="img/lanterns.webp" width="1400" height="704" alt="Paper lanterns in red, blue, pink and yellow hanging under the red ceiling at Chiang Mai Night Bazaar" loading="lazy">
+        </figure>
+        <div class="split__copy">
+          <p class="eyebrow">Groups and catering</p>
+          <h2>Bringing twelve or more?</h2>
+          <p>The restaurant seats large groups for family dinners, celebrations and work gatherings, and caters Northern Thai food for events around Chicago. Send the date and headcount and the team replies with options.</p>
+          <p><a class="btn btn--gold" href="#/groups">Plan a group or catering order</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band band--paper">
+      <div class="wrap visit-strip">
+        <div>
+          <p class="eyebrow">Find us</p>
+          <h2>215 W North Ave, Old Town</h2>
+          <p class="visit-strip__line"><span data-status-inline>See posted hours</span></p>
+          <div class="hero__actions">
+            <a class="btn btn--ink" data-link="directions" href="https://www.google.com/maps/search/?api=1&amp;query=Chiang%20Mai%20Night%20Bazaar%2C%20215%20W%20North%20Ave%2C%20Chicago%2C%20IL%2060610" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn--line" href="tel:+13127540119">Call (312) 754-0119</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="h-small">Hours</h3>
+          <table class="hours" data-hours aria-label="Opening hours"></table>
+          <p class="fine">Online ordering closes 30 minutes before the dining room.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== MENU ============================== -->
+  <section class="page" data-page="menu" aria-labelledby="menu-h" hidden>
+    <div class="band band--night band--lattice page-head">
+      <div class="wrap">
+        <p class="eyebrow">The menu</p>
+        <h1 id="menu-h" tabindex="-1">Everything the kitchen makes, on one page</h1>
+        <p class="page-head__lede"><span data-menu-count>The full list</span> from the restaurant's online ordering menu. Tap the plus on anything you want to remember and it lands on your table list.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#/reserve">Reserve a table</a>
+          <a class="btn btn--paper" data-link="order" href="https://order.toasttab.com/online/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener">Order on Toast</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-tools">
+      <div class="wrap menu-tools__in">
+        <div class="chips" id="menuChips" role="group" aria-label="Jump to a menu section"></div>
+      </div>
+    </div>
+
+    <div class="band band--paper band--menu">
+      <div class="wrap">
+        <div class="search">
+          <label class="vh" for="menuSearch">Search the menu</label>
+          <input type="search" id="menuSearch" placeholder="Search dishes, like khao soi or pork" autocomplete="off">
+        </div>
+        <p class="menu-note">Prices appear only where I could confirm the direct price on the restaurant's Toast menu in November 2026. The rest get filled in from the current menu before launch. Dishes with a choice of protein are priced by that choice on Toast.</p>
+        <p class="menu-empty" id="menuEmpty" hidden>No dishes match that search. Try a shorter word, or clear the search box.</p>
+        <div id="menuSections"></div>
+
+        <aside class="heat-inline" aria-labelledby="heat-inline-h">
+          <h2 id="heat-inline-h">Heat levels</h2>
+          <ol class="heat heat--paper" data-heat></ol>
+        </aside>
+      </div>
+    </div>
+
+    <div class="table-bar" id="tableBar" hidden>
+      <div class="wrap table-bar__in">
+        <p><strong id="tableCount">0 dishes</strong> on your table list</p>
+        <button type="button" class="btn btn--gold btn--sm" id="openTable" aria-haspopup="dialog">Review list</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== RESERVE ============================== -->
+  <section class="page" data-page="reserve" aria-labelledby="reserve-h" hidden>
+    <div class="band band--night band--lattice page-head">
+      <div class="wrap">
+        <p class="eyebrow">Reservations</p>
+        <h1 id="reserve-h" tabindex="-1">Reserve a table</h1>
+        <p class="page-head__lede">Reservations are encouraged, and walk-ins are welcome when there is room. Tables are booked through Resy. Pick your party and date here and you land on Resy with both filled in.</p>
+      </div>
+    </div>
+    <div class="band band--paper">
+      <div class="wrap reserve">
+        <form class="card form" id="reserveForm" novalidate>
+          <h2>Your party</h2>
+          <div class="field">
+            <label for="rsvParty">Guests</label>
+            <div class="stepper">
+              <button type="button" class="stepper__btn" data-step="-1" aria-label="One fewer guest">&minus;</button>
+              <input type="number" id="rsvParty" name="party" inputmode="numeric" min="1" max="60" value="2" aria-describedby="rsvPartyHelp">
+              <button type="button" class="stepper__btn" data-step="1" aria-label="One more guest">+</button>
+            </div>
+            <p class="help" id="rsvPartyHelp">Twelve or more goes to the restaurant as a group request.</p>
+          </div>
+          <div class="field">
+            <label for="rsvDate">Date</label>
+            <input type="date" id="rsvDate" name="date" required>
+            <p class="help" id="rsvDayHours" aria-live="polite"></p>
+          </div>
+
+          <div id="rsvSmall">
+            <a class="btn btn--gold btn--block" id="rsvResy" href="https://resy.com/cities/chicago-il/venues/chiang-mai-night-bazaar" target="_blank" rel="noopener">See open tables on Resy</a>
+            <p class="fine">Opens Resy in a new tab with your date and party size set. You choose the time and confirm there. This page does not show live availability.</p>
+          </div>
+
+          <div id="rsvGroup" hidden>
+            <h3 class="h-small">Group request</h3>
+            <div class="field">
+              <label for="rsvTime">Preferred time</label>
+              <input type="time" id="rsvTime" name="time" step="900">
+            </div>
+            <div class="field">
+              <label for="rsvName">Your name</label>
+              <input type="text" id="rsvName" name="name" autocomplete="name" required>
+              <p class="error" data-error-for="rsvName" hidden>Add a name so the restaurant knows who to ask for.</p>
+            </div>
+            <div class="field">
+              <label for="rsvContact">Phone or email</label>
+              <input type="text" id="rsvContact" name="contact" autocomplete="email" required>
+              <p class="error" data-error-for="rsvContact" hidden>Add a phone number or email so the restaurant can reply.</p>
+            </div>
+            <div class="field">
+              <label for="rsvNotes">Anything the kitchen should know <span class="opt">(optional)</span></label>
+              <textarea id="rsvNotes" name="notes" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold btn--block">Send group request</button>
+            <p class="fine">Demo form. It saves to this browser only and shows up in the staff inbox of this concept. Nothing is sent to the restaurant.</p>
+          </div>
+          <p class="form-done" id="rsvDone" role="status" hidden></p>
+        </form>
+
+        <div class="reserve__side">
+          <h2>Good to know</h2>
+          <ul class="ticks">
+            <li>Lunch and dinner every day. Monday to Thursday the restaurant closes between 3:00 and 4:30 PM.</li>
+            <li>Walk-ins are seated based on availability.</li>
+            <li>Parties of 12 or more are handled directly by the restaurant.</li>
+            <li>Prefer to call? <a href="tel:+13127540119">(312) 754-0119</a></li>
+          </ul>
+          <h3 class="h-small">Hours</h3>
+          <table class="hours" data-hours aria-label="Opening hours"></table>
+          <figure class="reserve__photo">
+            <img src="img/dining-room-reserved.webp" width="990" height="726" alt="Tables set for dinner at Chiang Mai Night Bazaar with a Reserved sign in the foreground" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== GROUPS ============================== -->
+  <section class="page" data-page="groups" aria-labelledby="groups-h" hidden>
+    <div class="band band--night band--lattice page-head">
+      <div class="wrap">
+        <p class="eyebrow">Groups and catering</p>
+        <h1 id="groups-h" tabindex="-1">Feed a crowd, here or at your place</h1>
+        <p class="page-head__lede">Two ways to do it. Tell the restaurant the date and the headcount and they come back with a plan.</p>
+      </div>
+    </div>
+    <div class="band band--paper">
+      <div class="wrap groups">
+        <div class="groups__offers">
+          <article class="offer">
+            <img src="img/dining-room-reserved.webp" width="990" height="726" alt="Dining room with tables pushed together and a Reserved sign" loading="lazy">
+            <h2>Groups of 12 or more</h2>
+            <p>Seating for family dinners, celebrations and business gatherings. Booking ahead lets the team arrange the tables so the whole group eats together. Share your preferred date, time, party size and any special requests.</p>
+          </article>
+          <article class="offer">
+            <img src="img/lanna-platter-overhead.webp" width="900" height="600" alt="Overhead view of a Northern Thai platter with chili dip, sausage, eggs and vegetables" loading="lazy">
+            <h2>Northern Thai catering</h2>
+            <p>For corporate events, private celebrations and community gatherings in Chicago. Options can include meal packages, shared platters, vegetarian selections and individually portioned dishes. Share your event date, guest count, location and menu preferences.</p>
+          </article>
+        </div>
+
+        <form class="card form" id="groupForm" novalidate>
+          <h2>Send a request</h2>
+          <fieldset class="seg">
+            <legend>What are you planning?</legend>
+            <label class="seg__opt"><input type="radio" name="kind" id="grpKindGroup" value="Group dinner" checked><span>Group dinner</span></label>
+            <label class="seg__opt"><input type="radio" name="kind" id="grpKindCater" value="Catering"><span>Catering</span></label>
+          </fieldset>
+          <div class="field-row">
+            <div class="field">
+              <label for="grpDate">Date</label>
+              <input type="date" id="grpDate" name="date" required>
+              <p class="error" data-error-for="grpDate" hidden>Pick the date you have in mind.</p>
+            </div>
+            <div class="field">
+              <label for="grpGuests">Guests</label>
+              <input type="number" id="grpGuests" name="guests" inputmode="numeric" min="1" max="500" required>
+              <p class="error" data-error-for="grpGuests" hidden>Add a rough headcount.</p>
+            </div>
+          </div>
+          <div class="field" id="grpTimeWrap">
+            <label for="grpTime">Preferred time <span class="opt">(optional)</span></label>
+            <input type="time" id="grpTime" name="time" step="900">
+          </div>
+          <div class="field" id="grpLocWrap" hidden>
+            <label for="grpLocation">Event location</label>
+            <input type="text" id="grpLocation" name="location" autocomplete="street-address">
+            <p class="error" data-error-for="grpLocation" hidden>Add the address or neighborhood for the event.</p>
+          </div>
+          <div class="field">
+            <label for="grpName">Your name</label>
+            <input type="text" id="grpName" name="name" autocomplete="name" required>
+            <p class="error" data-error-for="grpName" hidden>Add a name so the restaurant knows who to ask for.</p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="grpEmail">Email</label>
+              <input type="email" id="grpEmail" name="email" autocomplete="email" required>
+              <p class="error" data-error-for="grpEmail" hidden>Add an email like name@example.com.</p>
+            </div>
+            <div class="field">
+              <label for="grpPhone">Phone <span class="opt">(optional)</span></label>
+              <input type="tel" id="grpPhone" name="phone" autocomplete="tel">
+            </div>
+          </div>
+          <div class="field">
+            <label for="grpNotes">Menu preferences and requests <span class="opt">(optional)</span></label>
+            <textarea id="grpNotes" name="notes" rows="4"></textarea>
+          </div>
+          <label class="check"><input type="checkbox" id="grpAttach" name="attach"><span>Include my table list from the menu (<span id="grpAttachCount">0 dishes</span>)</span></label>
+          <button type="submit" class="btn btn--gold btn--block">Send request</button>
+          <p class="fine">Demo form. It saves to this browser only and shows up in the staff inbox of this concept. Nothing is sent to the restaurant.</p>
+          <p class="form-done" id="grpDone" role="status" hidden></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== STORY ============================== -->
+  <section class="page" data-page="story" aria-labelledby="story-h" hidden>
+    <div class="band band--night band--lattice page-head">
+      <div class="wrap">
+        <p class="eyebrow">Heritage</p>
+        <h1 id="story-h" tabindex="-1">A night out in Chiang Mai, on North Avenue</h1>
+      </div>
+    </div>
+    <div class="band band--paper">
+      <div class="wrap story">
+        <div class="story__text">
+          <p class="story__first">Chiang Mai Night Bazaar brings the flavors and spirit of Northern Thailand to Chicago. The restaurant takes its cue from the lively night markets of Chiang Mai and celebrates Northern Thai cooking, bold regional flavors and the warm hospitality of Lanna culture.</p>
+          <p>From comforting local favorites to street-food-inspired dishes, every plate is meant to carry the sights, aromas and energy of a night out in Chiang Mai, right here in Chicago.</p>
+          <h2>What Northern Thai cooking tastes like</h2>
+          <p>Fragrant herbs, rich curries, grilled meats and chili dips. If you know Thai food from pad thai and green curry, the north is a turn from that: khao soi in coconut curry broth, sai oua sausage with lemongrass and galangal, and dips like nam prik noom that you scoop with vegetables and crispy pork rinds.</p>
+          <p>Whether it is your first time with this food or a taste of home, the restaurant invites you to gather, share and order for the table.</p>
+          <p><a class="btn btn--ink" href="#/menu">Read the menu</a></p>
+        </div>
+        <div class="story__photos">
+          <figure class="arch"><img src="img/dining-room-open-sign.webp" width="1000" height="985" alt="The dining room seen through the front window with the Open sign lit" loading="lazy"></figure>
+          <figure><img src="img/lanterns.webp" width="1400" height="704" alt="Colored paper lanterns hanging from the ceiling" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== VISIT ============================== -->
+  <section class="page" data-page="visit" aria-labelledby="visit-h" hidden>
+    <div class="band band--night band--lattice page-head">
+      <div class="wrap">
+        <p class="eyebrow">Visit and contact</p>
+        <h1 id="visit-h" tabindex="-1">215 W North Ave, Chicago</h1>
+        <p class="status" data-status>Checking posted hours</p>
+      </div>
+    </div>
+    <div class="band band--paper">
+      <div class="wrap visit">
+        <div class="card">
+          <h2>Hours</h2>
+          <table class="hours" data-hours aria-label="Opening hours"></table>
+          <p class="fine">Online ordering closes 30 minutes before the dining room.</p>
+        </div>
+        <div class="card">
+          <h2>Get here</h2>
+          <address>
+            Chiang Mai Night Bazaar<br>
+            215 W North Ave<br>
+            Chicago, IL 60610
+          </address>
+          <p>Old Town.</p>
+          <p><a class="btn btn--ink btn--block" data-link="directions" href="https://www.google.com/maps/search/?api=1&amp;query=Chiang%20Mai%20Night%20Bazaar%2C%20215%20W%20North%20Ave%2C%20Chicago%2C%20IL%2060610" target="_blank" rel="noopener">Open directions in Google Maps</a></p>
+        </div>
+        <div class="card">
+          <h2>Talk to us</h2>
+          <dl class="contact">
+            <dt>Phone</dt>
+            <dd><a href="tel:+13127540119">(312) 754-0119</a></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:cnxnightbazaar@gmail.com">cnxnightbazaar@gmail.com</a></dd>
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/chiangmai_nightbazaar/" target="_blank" rel="noopener">@chiangmai_nightbazaar</a></dd>
+            <dt>Facebook</dt>
+            <dd><a href="https://www.facebook.com/chiangmaichicago" target="_blank" rel="noopener">chiangmaichicago</a></dd>
+          </dl>
+        </div>
+        <div class="card card--gift">
+          <h2>Gift cards</h2>
+          <p>eGift cards are sold through Toast.</p>
+          <p><a class="btn btn--gold btn--block" data-link="gift" href="https://order.toasttab.com/egiftcards/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener">Buy an eGift card on Toast</a></p>
+          <p class="fine">Opens Toast in a new tab. This concept takes no payments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== ADMIN (hidden staff inbox) ============================== -->
+  <section class="page" data-page="admin" aria-labelledby="admin-h" hidden>
+    <div class="band band--paper page-head page-head--plain">
+      <div class="wrap">
+        <p class="demo-flag">Demo inbox</p>
+        <h1 id="admin-h" tabindex="-1">Staff inbox</h1>
+        <p class="page-head__lede">Requests sent from the forms on this concept land here. Everything is stored in this browser only. The live version would sit behind a staff login and email the restaurant when something new arrives.</p>
+        <div class="admin-tools">
+          <div class="chips" id="adminFilter" role="group" aria-label="Filter requests">
+            <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-filter="new" aria-pressed="false">New</button>
+            <button type="button" class="chip" data-filter="done" aria-pressed="false">Handled</button>
+          </div>
+          <div class="admin-tools__right">
+            <button type="button" class="btn btn--line btn--sm" id="adminSamples">Add two sample requests</button>
+            <button type="button" class="btn btn--line btn--sm" id="adminClear">Clear inbox</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="band band--paper band--tight">
+      <div class="wrap">
+        <p class="menu-empty" id="adminEmpty" hidden>Nothing here yet. Send a request from the Reserve page (12 or more guests) or the Groups and catering page and it shows up in this list.</p>
+        <ul class="inbox" id="adminList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== NOT FOUND ============================== -->
+  <section class="page" data-page="missing" aria-labelledby="missing-h" hidden>
+    <div class="band band--night band--lattice page-head">
+      <div class="wrap">
+        <h1 id="missing-h" tabindex="-1">That page is not on the menu</h1>
+        <p class="page-head__lede">The link may be old. Head back to the start.</p>
+        <p><a class="btn btn--gold" href="#/">Go to the home page</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer band band--night">
+  <div class="wrap site-footer__grid">
+    <div>
+      <p class="site-footer__name">Chiang Mai Night Bazaar</p>
+      <p>215 W North Ave, Chicago, IL 60610<br><a href="tel:+13127540119">(312) 754-0119</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="#/menu">Menu</a></li>
+        <li><a href="#/reserve">Reserve</a></li>
+        <li><a href="#/groups">Groups and catering</a></li>
+        <li><a href="#/story">Story</a></li>
+        <li><a href="#/visit">Visit and contact</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Order and follow">
+      <ul>
+        <li><a data-link="order" href="https://order.toasttab.com/online/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener">Order online</a></li>
+        <li><a data-link="gift" href="https://order.toasttab.com/egiftcards/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener">Gift cards</a></li>
+        <li><a href="https://www.instagram.com/chiangmai_nightbazaar/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/chiangmaichicago" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap site-footer__note">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges. <button type="button" class="linklike" data-open-concept>About this concept</button></p>
+  </div>
+</footer>
+
+<!-- Sticky mobile action bar -->
+<nav class="action-bar" aria-label="Quick actions">
+  <a href="tel:+13127540119"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.5h3l1.5 4.6-2.2 1.6a13 13 0 0 0 6.4 6.4l1.6-2.2 4.6 1.5v3a2.6 2.6 0 0 1-2.8 2.6C10.4 19.5 4.5 13.6 4 5.3A2.6 2.6 0 0 1 6.6 2.5Z"/></svg><span>Call</span></a>
+  <a href="#/reserve" class="is-main"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M3.5 9h17M5 4.500h14A1.5 1.5 0 0 1 20.5 6v13.5A1.5 1.5 0 0 1 19 21H5a1.5 1.5 0 0 1-1.5-1.500V6A1.5 1.5 0 0 1 5 4.5Z"/></svg><span>Reserve</span></a>
+  <a data-link="order" href="https://order.toasttab.com/online/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.500H6.2L5 8ZM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><span>Order</span></a>
+  <a data-link="directions" href="https://www.google.com/maps/search/?api=1&amp;query=Chiang%20Mai%20Night%20Bazaar%2C%20215%20W%20North%20Ave%2C%20Chicago%2C%20IL%2060610" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500s7-6.3 7-11.7a7 7 0 0 0-14 0c0 5.4 7 11.7 7 11.7ZM12 12.3a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2Z"/></svg><span>Directions</span></a>
+</nav>
+
+<!-- Table list dialog -->
+<dialog class="sheet" id="tableDialog" aria-labelledby="table-h">
+  <div class="sheet__head">
+    <h2 id="table-h">Your table list</h2>
+    <button type="button" class="sheet__close" data-close aria-label="Close table list">&times;</button>
+  </div>
+  <div class="sheet__body">
+    <p class="fine">A cheat sheet for the table. It stays in this browser and does not place an order.</p>
+    <ul class="table-list" id="tableList"></ul>
+    <p class="menu-empty" id="tableEmpty" hidden>Nothing on the list yet. Tap the plus next to a dish on the menu.</p>
+    <div class="sheet__actions">
+      <a class="btn btn--gold" href="#/reserve" data-close-on-nav>Reserve a table</a>
+      <a class="btn btn--ink" data-link="order" href="https://order.toasttab.com/online/chiang-mai-night-bazaar-215-west-north-avenue" target="_blank" rel="noopener">Order these on Toast</a>
+      <button type="button" class="btn btn--line" id="copyTable">Copy list</button>
+      <button type="button" class="btn btn--line" id="clearTable">Clear list</button>
+    </div>
+    <p class="fine">Toast opens with an empty cart. Add these dishes there. Carrying the list into Toast is not possible from an outside site.</p>
+    <p class="form-done" id="tableMsg" role="status" hidden></p>
+  </div>
+</dialog>
+
+<!-- About this concept dialog -->
+<dialog class="sheet sheet--wide" id="conceptDialog" aria-labelledby="concept-h">
+  <div class="sheet__head">
+    <h2 id="concept-h">About this concept</h2>
+    <button type="button" class="sheet__close" data-close aria-label="Close">&times;</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Concept notes">
+    <button type="button" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true">Today</button>
+    <button type="button" role="tab" id="tab-changed" aria-controls="panel-changed" aria-selected="false" tabindex="-1">What changed</button>
+    <button type="button" role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">Plan</button>
+    <button type="button" role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions</button>
+  </div>
+  <div class="sheet__body">
+    <div role="tabpanel" id="panel-today" aria-labelledby="tab-today" tabindex="0">
+      <p class="fine">What I saw on chiangmaichicago.com on November 17, 2026.</p>
+      <h3>Working well</h3>
+      <ul>
+        <li>The photography is strong and clearly yours. Every photo on this concept came from your site.</li>
+        <li>Hours, address and phone are on the home page.</li>
+        <li>Resy handles tables and Toast handles ordering and gift cards. Both stay.</li>
+      </ul>
+      <h3>Where guests drop off</h3>
+      <ul>
+        <li><strong>The menu.</strong> The Menu Highlights page shows four dishes and no prices. The full menu lives only inside Toast ordering. When I opened it after closing it read "Only accepting scheduled orders" and the dish list did not load for me.</li>
+        <li><strong>Catering and Events.</strong> The page describes both services and says guests can submit a date and guest count. I found no form, button, phone number or email on that page.</li>
+        <li><strong>Calling and directions.</strong> Phone, address and email are plain text. There is nothing to tap for a call or a map, and no link to Instagram or Facebook.</li>
+        <li><strong>Search.</strong> The browser tab reads "Home | Chiang Mai Night Baz" with the Wix icon, and no search description is set.</li>
+        <li><strong>Delivery apps.</strong> Where I could compare, DoorDash lists dishes about 15% above your Toast price (Lanna Combo: $28.00 on Toast, $32.20 on DoorDash). The site should send people to Toast first.</li>
+      </ul>
+      <p class="callout"><strong>Biggest leak:</strong> people look up the menu before they book, and the site cannot show it to them.</p>
+      <div class="shots">
+        <figure><img src="img/before-home-mobile.webp" width="360" height="1487" alt="Current home page on a phone" loading="lazy"><figcaption>Home, phone</figcaption></figure>
+        <figure><img src="img/before-menu-mobile.webp" width="360" height="2498" alt="Current Menu Highlights page on a phone" loading="lazy"><figcaption>Menu Highlights, phone</figcaption></figure>
+        <figure class="shots__wide"><img src="img/before-events-desktop.webp" width="900" height="534" alt="Current Catering and Events page on a desktop screen" loading="lazy"><figcaption>Catering and Events, desktop</figcaption></figure>
+      </div>
+    </div>
+    <div role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" tabindex="0" hidden>
+      <ul>
+        <li><strong>The whole menu is on the site.</strong> <span data-menu-count>Every dish</span> in sections you can jump between and search, with the heat guide beside it.</li>
+        <li><strong>Table list.</strong> Guests tap a plus to shortlist dishes, then reserve or order.</li>
+        <li><strong>Reserve in one step.</strong> Pick guests and date here and Resy opens with both filled in. Twelve or more becomes a group request to you.</li>
+        <li><strong>Groups and catering has a form.</strong> It asks for exactly what your page says to submit: date, guest count, location and menu preferences.</li>
+        <li><strong>Tap to call, tap for directions</strong> and an open-now line worked out from your posted hours.</li>
+        <li><strong>Direct first.</strong> Order and gift card buttons go to your Toast pages. Delivery apps are not linked.</li>
+        <li>Small spelling fixes in dish descriptions.</li>
+      </ul>
+      <h3>What is and is not wired</h3>
+      <ul>
+        <li>Resy and Toast buttons are your real links.</li>
+        <li>Forms save to this browser only. See them in the <a href="#/admin" data-close-on-nav>demo staff inbox</a>.</li>
+        <li>No live availability, no payments, no logins.</li>
+      </ul>
+    </div>
+    <div role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
+      <ol>
+        <li>You send the current dine-in menu with prices and say which photos to keep.</li>
+        <li>I finish the content and connect the forms to a real inbox with a staff login, with an email to you for each new request.</li>
+        <li>We point chiangmaichicago.com at the new site. Resy and Toast keep working as they do now.</li>
+        <li>I add the search basics: page titles, description, restaurant details for Google, and the menu link on your Google profile.</li>
+        <li>You get a one-page guide for changing hours and menu items yourself.</li>
+      </ol>
+      <p class="callout"><strong>Jason's proposal, open to adjust:</strong> I build and launch the site as a trade for dining credit. After launch, one flat monthly fee covers hosting plus menu and hours changes. No commission on orders or reservations.</p>
+    </div>
+    <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
+      <ul>
+        <li>Who updates the Wix site today, and how often does the menu change?</li>
+        <li>Can you share the full dine-in menu with current prices? I only show prices I could confirm.</li>
+        <li>Is Resy staying as the reservations system?</li>
+        <li>Where should group and catering requests go?</li>
+        <li>Catering: is there a minimum order, lead time or delivery area? Groups: what is the largest party you seat?</li>
+        <li>The online menu lists soft drinks and Thai teas. Is there a bar menu to add?</li>
+        <li>The Infatuation says this is the team behind Tuk Tuk Thai Isan Street Food. Do you want that on the site?</li>
+        <li>Are you happy for the site to use the photos from your shoot? Is there one of the mural outside?</li>
+      </ul>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript>
+  <p class="noscript">This concept needs JavaScript for the menu and forms. Call (312) 754-0119, reserve on Resy, or order on Toast.</p>
+</noscript>
+
+<!-- Shared SVG symbols -->
+<svg width="0" height="0" class="vh" aria-hidden="true" focusable="false">
+  <symbol id="lantern" viewBox="0 0 60 130">
+    <path d="M30 0v12" stroke="currentColor" stroke-width="1.5" fill="none" opacity=".7"/>
+    <rect x="21" y="11" width="18" height="6" rx="1" fill="currentColor"/>
+    <path d="M30 17 52 33v30L30 79 8 63V33Z" fill="currentColor"/>
+    <path d="M30 27 43 48 30 69 17 48Z" fill="#fff6d8" opacity=".55"/>
+    <path d="M30 37 36 48 30 59 24 48Z" fill="currentColor" opacity=".8"/>
+    <path d="M12 71h8v40l-4 9-4-9ZM26 79h8v38l-4 9-4-9ZM40 71h8v40l-4 9-4-9Z" fill="currentColor" opacity=".82"/>
+  </symbol>
+  <symbol id="chili" viewBox="0 0 24 24">
+    <path d="M14.5 5.5c.2-1.5 1.2-2.6 2.8-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M12.6 6.2c2.2-.8 4.4.5 4.7 2.7.7 5.2-4.3 10.8-12.2 11.6 4.3-2.6 5.6-6.5 5.6-10.6 0-1.7.7-3.2 1.9-3.7Z" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<script src="js/site.js"></script>
+</body>
+</html>
